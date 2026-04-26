@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiet Structure — Jisong Bang</title>
+  <meta name="description" content="A small photography portfolio by Jisong Bang: light, space, and structure briefly aligned." />
+  <meta property="og:title" content="Quiet Structure — Jisong Bang" />
+  <meta property="og:description" content="Light, space, and structure briefly aligned." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/01-purple-silhouette-sky.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">Photography · 2018–2026</p>
+      <h1>Quiet Structure</h1>
+      <p class="intro">빛과 공간, 구조가 잠깐 정렬되던 순간들.</p>
+    </div>
+    <nav aria-label="site navigation">
+      <a href="#works">Works</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="hero photograph">
+      <img src="assets/images/01-purple-silhouette-sky.jpg" alt="Purple sunset sky with silhouetted people on a ridge" />
+    </section>
+
+    <section id="works" class="gallery" aria-label="photography portfolio">
+      <article class="photo-card wide">
+        <img src="assets/images/02-autumn-river-bridge.jpg" alt="Autumn river landscape with bridge and warm sunset sky" loading="lazy" />
+        <div class="caption"><span>01</span><p>Autumn River</p></div>
+      </article>
+
+      <article class="photo-card tall">
+        <img src="assets/images/06-green-path.jpeg" alt="Narrow green forest path under dense trees" loading="lazy" />
+        <div class="caption"><span>02</span><p>Green Path</p></div>
+      </article>
+
+      <article class="photo-card tall">
+        <img src="assets/images/07-spring-lake.jpg" alt="Blue sky over green hills and a river" loading="lazy" />
+        <div class="caption"><span>03</span><p>Spring Lake</p></div>
+      </article>
+
+      <article class="photo-card wide">
+        <img src="assets/images/16-autumn-garden-reflection.jpeg" alt="Autumn garden with red leaves reflected in a pond" loading="lazy" />
+        <div class="caption"><span>04</span><p>Autumn Garden</p></div>
+      </article>
+
+      <article class="photo-card wide">
+        <img src="assets/images/17-urban-reflection.jpg" alt="University buildings reflected in a calm lake at dusk" loading="lazy" />
+        <div class="caption"><span>05</span><p>Urban Reflection</p></div>
+      </article>
+
+      <article class="photo-card tall">
+        <img src="assets/images/19-snow-forest-light.jpeg" alt="Snow-covered forest trees lit from above" loading="lazy" />
+        <div class="caption"><span>06</span><p>Snow Forest</p></div>
+      </article>
+
+      <article class="photo-card wide">
+        <img src="assets/images/25-campus-light.jpg" alt="Night campus with bright white installation lights and warm building lights" loading="lazy" />
+        <div class="caption"><span>07</span><p>Campus Light</p></div>
+      </article>
+
+      <article class="photo-card tall">
+        <img src="assets/images/27-jellyfish-blue.jpg" alt="Blue translucent jellyfish against a pale blue background" loading="lazy" />
+        <div class="caption"><span>08</span><p>Jellyfish Blue</p></div>
+      </article>
+
+      <article class="photo-card wide">
+        <img src="assets/images/36-city-sunset-road.jpeg" alt="City roads and buildings under a warm sunset and wide sky" loading="lazy" />
+        <div class="caption"><span>09</span><p>City Sunset Road</p></div>
+      </article>
+
+      <article class="photo-card tall final-card">
+        <img src="assets/images/01-purple-silhouette-sky.jpg" alt="Purple sunset sky with silhouetted people on a ridge" loading="lazy" />
+        <div class="caption"><span>10</span><p>Purple Silhouette</p></div>
+      </article>
+    </section>
+
+    <section id="about" class="about">
+      <p class="eyebrow">About</p>
+      <h2>Dreamlike structure in ordinary places.</h2>
+      <p>
+        A small collection of photographs where light, color, and spatial order briefly aligned.
+        Shot between 2018 and 2026.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Jisong Bang</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
